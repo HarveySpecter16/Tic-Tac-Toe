@@ -11,6 +11,7 @@ function createBoard() {
   startCells.forEach((cell, index) => {
     const cellElement = document.createElement("div")
     cellElement.classList.add("square")
+    cellElement.innerHTML = index
     gameBoard.append(cellElement)
   })
 }
