@@ -14,10 +14,13 @@ body {
   background-color: black;
   display: flex;
   flex-wrap: wrap;
+  border: solid 1px black;
 }
   
 .square {
   width: 100px;
   height: 100px;
-background-color: white;
+  background-color: white;
+  border: solid 2px black;
+  box-sizing: border-box;
 }
