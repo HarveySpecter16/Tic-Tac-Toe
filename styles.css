@@ -35,3 +35,14 @@ body {
   border: 15px solid blue;
   box-sizing: border-box;
 }
+
+.cross {
+  height: 90px;
+  width: 90px;
+  position: relative;
+}
+
+.cross:before, .cross:after {
+  content: "",
+  position: absolute;
+  background-color: red;
