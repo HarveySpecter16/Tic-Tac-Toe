@@ -5,7 +5,7 @@ const startCells = [
   "", "", "",
   "", "", ""
 ];
-infoDisplay.textContent= "Circle goes first"
+infoDisplay.textContent= "Circle goes first";
 
 function createBoard() {
   startCells.forEach((cell, index) => {
