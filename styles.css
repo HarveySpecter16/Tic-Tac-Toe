@@ -31,7 +31,7 @@ body {
 .circle {
   height: 90px;
   width: 90px;
-  border-radius: 50%
+  border-radius: 50%;
   border: 15px solid blue;
   box-sizing: border-box;
 }
