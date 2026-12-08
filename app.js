@@ -4,7 +4,7 @@ const startCells = [
   "", "", "",
   "", "", "",
   "", "", ""
-]
+];
 infoDisplay.textContent= "Circle goes first"
 
 function createBoard() {
@@ -13,7 +13,7 @@ function createBoard() {
     cellElement.classList.add("square")
     const circleElement = document.createElement("div")
     circleElement.classList.add("circle")
-    cellElement.append(circleElement
+    cellElement.append(circleElement)
     gameBoard.append(cellElement)
   })
 }
